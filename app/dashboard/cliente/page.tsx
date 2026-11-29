@@ -1,0 +1,7 @@
+import RoleDashboard from "@/src/shared/components/dashboard/RoleDashboard";
+import { requireDashboardRole } from "@/src/lib/auth-server";
+
+export default async function ClientDashboard() {
+  await requireDashboardRole("user");
+  return <RoleDashboard role="user" />;
+}

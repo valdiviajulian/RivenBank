@@ -1,0 +1,10 @@
+.preview {
+  width: 160px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .preview {
+    width: 120px;
+  }
+}

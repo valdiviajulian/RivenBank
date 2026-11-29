@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="56" viewBox="0 0 208 56" fill="none">
+  <title>RIVEN</title>
+  <g fill="#111111">
+    <path fill-rule="evenodd" d="M4 52V4h22c12 0 19 6 19 16 0 7-4 12-10 15l14 17H37L24 36H14v16H4Zm10-39v14h11c6 0 10-2 10-7s-4-7-10-7H14Z" clip-rule="evenodd"/>
+    <path d="M52 4h10v48H52z"/>
+    <path d="M65 4h11l14.5 35L105 4h11L95.5 52h-10L65 4Z"/>
+    <path d="M119 4h35v9h-25v10h22v9h-22v11h25v9h-35V4Z"/>
+    <path d="M158 52V4h10l26 31V4h10v48h-9l-27-32v32h-10Z"/>
+  </g>
+</svg>
